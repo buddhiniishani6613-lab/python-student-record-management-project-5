@@ -25,10 +25,5 @@ A beginner-friendly Student Record Management System developed using Python. Thi
 ## Note
 - This is a beginner console application. Student records are stored in memory while the program is running. Records are not permanently saved when the program closes. This version does not use a database or file storage.
 
-## Project Information
-- Project: Simple Calculator
-- Language: Python 
-- Level: Beginner
-
 ## Author
 - W. Buddhini Ishani
